@@ -1,0 +1,32 @@
+{
+  "name": "@climateguard/sdk",
+  "version": "1.0.0",
+  "description": "Climate Insurance Off-chain SDK for Cardano",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/src/index.js",
+      "types": "./dist/src/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "test:create": "tsx src/examples/create-policy.ts",
+    "test:claim": "tsx src/examples/claim-payout.ts"
+  },
+  "dependencies": {
+    "@lucid-evolution/lucid": "^0.3.53",
+    "@noble/hashes": "^1.6.0",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "@lucid-evolution/utils": "^0.1.66",
+    "@types/node": "^20.19.27",
+    "cbor": "^10.0.11",
+    "tsx": "^4.21.0",
+    "typescript": "^5.0.0"
+  }
+}

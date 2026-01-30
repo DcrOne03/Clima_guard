@@ -1,0 +1,16 @@
+name = "climateguard/climate_insurance"
+version = "1.0.0"
+compiler = "v1.1.19"
+plutus = "v3"
+license = "MIT"
+description = "Decentralized Climate Insurance Smart Contract for Farmers"
+
+[repository]
+user = "climateguard"
+project = "climate_insurance"
+platform = "github"
+
+[[dependencies]]
+name = "aiken-lang/stdlib"
+version = "v2.2.0"
+source = "github"
